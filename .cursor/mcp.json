@@ -10,7 +10,7 @@
         "--project-ref",
         "kschttkyjjjwaceqgqai"
       ],
-      "envFile": "${workspaceFolder}/.env.local"
+      "envFile": "${workspaceFolder}/.env.mcp.local"
     }
   }
 }
